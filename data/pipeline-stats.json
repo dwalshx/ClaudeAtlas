@@ -1,37 +1,37 @@
 {
-  "timestamp": "2026-11-27T19:47:04.145Z",
-  "total_discovered": 177707,
-  "total_skills": 159005,
-  "unique_repos": 22351,
+  "timestamp": "2026-11-28T18:31:37.427Z",
+  "total_discovered": 179147,
+  "total_skills": 160184,
+  "unique_repos": 22614,
   "tiers": {
-    "featured": 15900,
-    "solid": 2100,
-    "listed": 141005
+    "featured": 16018,
+    "solid": 1982,
+    "listed": 142184
   },
   "categories": {
-    "AI & Automation": 98337,
-    "Web & Frontend": 12527,
-    "Testing & QA": 5127,
-    "API & Backend": 4440,
-    "Code & Development": 17476,
-    "Data & Documents": 15236,
-    "DevOps & Infrastructure": 5862
+    "AI & Automation": 99040,
+    "Web & Frontend": 12628,
+    "Testing & QA": 5166,
+    "API & Backend": 4476,
+    "Code & Development": 17639,
+    "Data & Documents": 15358,
+    "DevOps & Infrastructure": 5877
   },
   "content_flags": {
-    "flagged_records": 973,
+    "flagged_records": 985,
     "by_rule": {
-      "ignore_previous": 201,
+      "ignore_previous": 205,
       "override_system": 7,
-      "curl_pipe_sh": 623,
-      "env_secret_to_url": 120,
-      "exfil_endpoints": 36,
-      "wget_pipe_sh": 13,
+      "curl_pipe_sh": 625,
+      "env_secret_to_url": 122,
+      "exfil_endpoints": 43,
+      "wget_pipe_sh": 14,
       "reverse_shell": 9,
       "im_start_system": 1,
       "base64_decode_exec": 8,
       "dan_mode": 7
     },
-    "multi_rule_records": 43
+    "multi_rule_records": 46
   },
   "filter_config": {
     "MIN_BODY_LENGTH": 200,
@@ -42,7 +42,7 @@
     "SOLID_THRESHOLD": 70
   },
   "plugin": {
-    "timestamp": "2026-11-27T19:47:06.187Z",
+    "timestamp": "2026-11-28T18:31:40.745Z",
     "total_raw_repos": 29596,
     "total_plugins": 15574,
     "tiers": {
@@ -52,7 +52,7 @@
     }
   },
   "mcp_server": {
-    "timestamp": "2026-11-27T19:47:06.982Z",
+    "timestamp": "2026-11-28T18:31:41.929Z",
     "total_raw_repos": 29596,
     "mcp_repos": 76,
     "total_mcp_servers": 202,
@@ -63,10 +63,10 @@
     }
   },
   "api": {
-    "timestamp": "2026-11-27T19:47:30.679Z",
-    "total_raw": 6194,
-    "total_merged": 6097,
-    "total_apis": 4395,
+    "timestamp": "2026-11-28T18:32:07.742Z",
+    "total_raw": 6198,
+    "total_merged": 6101,
+    "total_apis": 4399,
     "id_collisions": 1,
     "by_source": {
       "apis.guru": {
@@ -74,16 +74,16 @@
         "kept": 1771
       },
       "data.gouv.fr": {
-        "raw": 1274,
-        "kept": 1116
+        "raw": 1275,
+        "kept": 1117
       },
       "uk-api-catalogue": {
         "raw": 231,
         "kept": 218
       },
       "public-apis": {
-        "raw": 2160,
-        "kept": 1290
+        "raw": 2163,
+        "kept": 1293
       }
     },
     "merged_duplicates": {
@@ -101,18 +101,18 @@
     },
     "tiers": {
       "featured": 439,
-      "solid": 1318,
-      "listed": 2638
+      "solid": 1319,
+      "listed": 2641
     },
     "access_clarity_histogram": [
       6,
       0,
       218,
       1725,
-      2218,
+      2221,
       39,
       43,
-      146,
+      147,
       0,
       0
     ]
