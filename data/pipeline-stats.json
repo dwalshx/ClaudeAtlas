@@ -1,28 +1,28 @@
 {
-  "timestamp": "2026-12-04T18:58:28.501Z",
-  "total_discovered": 189691,
-  "total_skills": 169483,
-  "unique_repos": 24093,
+  "timestamp": "2026-12-05T18:39:52.690Z",
+  "total_discovered": 191437,
+  "total_skills": 171033,
+  "unique_repos": 24400,
   "tiers": {
-    "featured": 16948,
-    "solid": 1052,
-    "listed": 151483
+    "featured": 17103,
+    "solid": 897,
+    "listed": 153033
   },
   "categories": {
-    "AI & Automation": 103709,
-    "Web & Frontend": 13791,
-    "Testing & QA": 5331,
-    "API & Backend": 4650,
-    "Code & Development": 18899,
-    "Data & Documents": 16696,
-    "DevOps & Infrastructure": 6407
+    "AI & Automation": 104621,
+    "Web & Frontend": 14033,
+    "Testing & QA": 5357,
+    "API & Backend": 4676,
+    "Code & Development": 19057,
+    "Data & Documents": 16854,
+    "DevOps & Infrastructure": 6435
   },
   "content_flags": {
-    "flagged_records": 1045,
+    "flagged_records": 1053,
     "by_rule": {
-      "ignore_previous": 225,
+      "ignore_previous": 230,
       "override_system": 7,
-      "curl_pipe_sh": 643,
+      "curl_pipe_sh": 646,
       "env_secret_to_url": 141,
       "exfil_endpoints": 48,
       "wget_pipe_sh": 14,
@@ -42,7 +42,7 @@
     "SOLID_THRESHOLD": 70
   },
   "plugin": {
-    "timestamp": "2026-12-04T18:58:31.842Z",
+    "timestamp": "2026-12-05T18:39:55.781Z",
     "total_raw_repos": 29596,
     "total_plugins": 15574,
     "tiers": {
@@ -52,7 +52,7 @@
     }
   },
   "mcp_server": {
-    "timestamp": "2026-12-04T18:58:33.031Z",
+    "timestamp": "2026-12-05T18:39:56.906Z",
     "total_raw_repos": 29596,
     "mcp_repos": 76,
     "total_mcp_servers": 202,
@@ -63,10 +63,10 @@
     }
   },
   "api": {
-    "timestamp": "2026-12-04T18:59:01.582Z",
-    "total_raw": 6270,
-    "total_merged": 6173,
-    "total_apis": 4470,
+    "timestamp": "2026-12-05T18:40:25.643Z",
+    "total_raw": 6277,
+    "total_merged": 6180,
+    "total_apis": 4478,
     "id_collisions": 1,
     "by_source": {
       "apis.guru": {
@@ -82,8 +82,8 @@
         "kept": 218
       },
       "public-apis": {
-        "raw": 2228,
-        "kept": 1358
+        "raw": 2235,
+        "kept": 1366
       }
     },
     "merged_duplicates": {
@@ -95,21 +95,21 @@
       "template_name": 0,
       "placeholder_description": 17,
       "biz_slop": 18,
-      "short_description": 1638,
+      "short_description": 1637,
       "no_home_url": 10,
       "no_base_or_spec": 20
     },
     "tiers": {
       "featured": 447,
-      "solid": 1341,
-      "listed": 2682
+      "solid": 1343,
+      "listed": 2688
     },
     "access_clarity_histogram": [
       6,
       0,
       218,
       1725,
-      2286,
+      2294,
       39,
       48,
       148,
