@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-08",
+  "timestamp": "2026-12-08T22:58:54.858Z",
+  "totals": {
+    "analyzed": 196349,
+    "indexed": 167176,
+    "duplicates": 29173,
+    "tiers": {
+      "featured": 19633,
+      "solid": 6601,
+      "listed": 170115
+    }
+  },
+  "by_entity_type": {
+    "skill": {
+      "records": 175757,
+      "indexed": 147661,
+      "duplicates": 28096,
+      "tiers": {
+        "featured": 17575,
+        "solid": 425,
+        "listed": 157757
+      }
+    },
+    "plugin": {
+      "records": 15574,
+      "indexed": 15053,
+      "duplicates": 521,
+      "tiers": {
+        "featured": 1557,
+        "solid": 4672,
+        "listed": 9345
+      }
+    },
+    "mcp_server": {
+      "records": 202,
+      "indexed": 202,
+      "duplicates": 0,
+      "tiers": {
+        "featured": 20,
+        "solid": 60,
+        "listed": 122
+      }
+    },
+    "api": {
+      "records": 4816,
+      "indexed": 4260,
+      "duplicates": 556,
+      "tiers": {
+        "featured": 481,
+        "solid": 1444,
+        "listed": 2891
+      }
+    }
+  },
+  "by_category": {
+    "ai-and-automation": 102368,
+    "code-and-development": 18905,
+    "data-and-documents": 15851,
+    "web-and-frontend": 13131,
+    "devops-and-infrastructure": 6066,
+    "api-and-backend": 5634,
+    "testing-and-qa": 4833,
+    "productivity-and-other": 388
+  },
+  "new_last_7d": 23925,
+  "maintenance": {
+    "active": 134818,
+    "abandoned": 32358
+  },
+  "unique_creators": 29031,
+  "churn": {
+    "archived": 1945,
+    "duplicates": 29173
+  }
+}
