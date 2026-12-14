@@ -1,29 +1,29 @@
 {
-  "timestamp": "2026-12-13T01:28:17.555Z",
-  "total_discovered": 204441,
-  "total_skills": 182041,
-  "unique_repos": 26674,
+  "timestamp": "2026-12-14T01:10:51.897Z",
+  "total_discovered": 205784,
+  "total_skills": 183247,
+  "unique_repos": 26952,
   "tiers": {
     "featured": 18000,
     "solid": 0,
-    "listed": 164041
+    "listed": 165247
   },
   "categories": {
-    "AI & Automation": 111473,
-    "Web & Frontend": 15092,
-    "Testing & QA": 5606,
-    "Code & Development": 20198,
-    "API & Backend": 4964,
-    "Data & Documents": 17991,
-    "DevOps & Infrastructure": 6717
+    "AI & Automation": 112286,
+    "Web & Frontend": 15192,
+    "Testing & QA": 5622,
+    "Code & Development": 20312,
+    "API & Backend": 4989,
+    "Data & Documents": 18111,
+    "DevOps & Infrastructure": 6735
   },
   "content_flags": {
-    "flagged_records": 1183,
+    "flagged_records": 1182,
     "by_rule": {
-      "ignore_previous": 276,
+      "ignore_previous": 277,
       "override_system": 9,
-      "curl_pipe_sh": 706,
-      "env_secret_to_url": 163,
+      "curl_pipe_sh": 703,
+      "env_secret_to_url": 164,
       "exfil_endpoints": 53,
       "wget_pipe_sh": 16,
       "reverse_shell": 9,
@@ -42,7 +42,7 @@
     "SOLID_THRESHOLD": 70
   },
   "plugin": {
-    "timestamp": "2026-12-13T01:28:20.801Z",
+    "timestamp": "2026-12-14T01:10:54.754Z",
     "total_raw_repos": 29596,
     "total_plugins": 15574,
     "tiers": {
@@ -52,7 +52,7 @@
     }
   },
   "mcp_server": {
-    "timestamp": "2026-12-13T01:28:22.031Z",
+    "timestamp": "2026-12-14T01:10:55.774Z",
     "total_raw_repos": 29596,
     "mcp_repos": 76,
     "total_mcp_servers": 202,
@@ -63,10 +63,10 @@
     }
   },
   "api": {
-    "timestamp": "2026-12-13T01:28:55.196Z",
-    "total_raw": 6756,
-    "total_merged": 6608,
-    "total_apis": 4902,
+    "timestamp": "2026-12-14T01:11:29.430Z",
+    "total_raw": 6775,
+    "total_merged": 6627,
+    "total_apis": 4921,
     "id_collisions": 1,
     "by_source": {
       "apis.guru": {
@@ -82,8 +82,8 @@
         "kept": 219
       },
       "public-apis": {
-        "raw": 2361,
-        "kept": 1491
+        "raw": 2380,
+        "kept": 1510
       }
     },
     "merged_duplicates": {
@@ -100,16 +100,16 @@
       "no_base_or_spec": 21
     },
     "tiers": {
-      "featured": 490,
-      "solid": 1470,
-      "listed": 2942
+      "featured": 492,
+      "solid": 1476,
+      "listed": 2953
     },
     "access_clarity_histogram": [
       6,
       0,
       219,
       1725,
-      2708,
+      2727,
       39,
       50,
       155,
